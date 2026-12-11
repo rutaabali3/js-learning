@@ -27,42 +27,11 @@
 
 ## Notes Index
 
-**LESSON 1 — variables in JavaScript**
-- [variable.md](notes.md/Lesson1/variable.md)
-- [scopes.md](notes.md/Lesson1/scopes.md)
-- [reassign-redeclare.md](notes.md/Lesson1/reassign-redeclare.md)
-- [hosting.md](notes.md/Lesson1/hosting.md)
-- [tdz.md](notes.md/Lesson1/tdz.md)
-
-**LESSON 2 — JavaScript data types**
-- [datatypes.md](notes.md/Lesson2/datatypes.md)
-- [dynamic-typing.md](notes.md/Lesson2/dynamic-typing.md)
-- [typeof-operator.md](notes.md/Lesson2/typeof-operator.md)
-- [truthy-and-falsy-values.md](notes.md/Lesson2/truthy-and-falsy-values.md)
-- [type-coercion.md](notes.md/Lesson2/type-coercion.md)
-- [quirks-in-js.md](notes.md/Lesson2/quirks-in-js.md)
-
-**LESSON 3 — operators**
-- [operators.md](notes.md/Lesson3/operators.md)
-- [arithmetic.md](notes.md/Lesson3/arithmetic.md)
-- [assignment.md](notes.md/Lesson3/assignment.md)
-- [comparison.md](notes.md/Lesson3/comparison.md)
-- [logical.md](notes.md/Lesson3/logical.md)
-- [unary.md](notes.md/Lesson3/unary.md)
-- [typeof.md](notes.md/Lesson3/typeof.md)
-- [instanceof.md](notes.md/Lesson3/instanceof.md)
-- [ternary.md](notes.md/Lesson3/ternary.md)
-- [bitwise.md](notes.md/Lesson3/bitwise.md) *(optional)*
-
-**LESSON 4 — logical patterns**
-- [logicpatterns.md](notes.md/Lesson4/logicpatterns.md)
-- [if-else.md](notes.md/Lesson4/if-else.md)
-- [else-if.md](notes.md/Lesson4/else-if.md)
-- [switch-case.md](notes.md/Lesson4/switch-case.md)
-- [return-early-pattern.md](notes.md/Lesson4/return-early-pattern.md)
-
-**LESSON 5 — loops**
-- [loops.md](notes.md/lesson5/loops.md)
+- [LESSON 1 — variables in JavaScript](notes.md/Lesson1/)
+- [LESSON 2 — JavaScript data types](notes.md/Lesson2/)
+- [LESSON 3 — operators](notes.md/Lesson3/)
+- [LESSON 4 — logical patterns](notes.md/Lesson4/)
+- [LESSON 5 — loops](notes.md/lesson5/)
 
 ---
 
